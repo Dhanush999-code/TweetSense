@@ -1,0 +1,10 @@
+# TweetSense - pinned to versions known to work together.
+# scikit-learn MUST be 1.6.1: that is the version your model/vectorizer were saved with.
+streamlit>=1.45.0
+scikit-learn==1.6.1
+numpy>=1.26,<3
+pandas>=2.0
+nltk>=3.8.1
+plotly>=6.0
+Pillow>=10.0
+tzdata
